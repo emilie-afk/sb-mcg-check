@@ -7,6 +7,6 @@
     "@netlify/blobs": "^8.0.0"
   },
   "scripts": {
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js test/readonly-api.*.test.mjs"
   }
 }
